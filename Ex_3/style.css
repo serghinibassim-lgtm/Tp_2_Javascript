@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    height: 200px;
+    width: 300px;
+    background-color: bisque;
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+input {
+    width: 200px;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    width: 100px;
+    padding: 8px;
+    margin: 1px;
+    background: goldenrod;
+    border: none;
+    border-radius: 5px;
+
+}
+
+button:hover {
+    background: greenyellow;
+}
+
+.Errore{
+    color: crimson;
+    padding: 0px;
+}

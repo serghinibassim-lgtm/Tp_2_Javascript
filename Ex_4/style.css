@@ -1,0 +1,65 @@
+.divcalcule {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.calculatrice {
+    height: 430px;
+    width: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    border: solid;
+    border-radius: 8px;
+
+    background-color: rgb(156, 164, 164);
+}
+
+#afichageResultat {
+    height: 60px;
+    width: 240px;
+    margin: 4px 4px;
+    border-radius: 9px;
+}
+
+.divbutton {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    border: solid;
+    border-radius: 10px;
+}
+
+.divRowbutoon {
+    display: flex;
+    flex-direction: row;
+    margin-top: 9px;
+    background-color: rgb(156, 164, 164);
+}
+
+input[type="button"] {
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+    margin: 5px 5px;
+
+}
+
+input[type="text"] {
+    text-align: right;
+
+}
+
+.divRowbutoonEqul {
+    display: flex;
+    flex-direction: row;
+    margin-top: 9px;
+    background-color: rgb(156, 164, 164);
+}
+
+#buttoncalc_equal {
+    width: 180px;
+}
