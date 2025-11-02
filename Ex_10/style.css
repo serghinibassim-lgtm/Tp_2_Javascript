@@ -1,0 +1,21 @@
+.modal{
+    display: none;
+    width: 300px;
+    background-color: aquamarine;
+    border: dashed;
+    position: fixed;
+    left: 0;
+    top: 0;
+    border-radius: 9px;
+    padding: 10px;
+    margin-top: 10px;
+}
+button{
+    width: 70px;
+    height:25px
+}
+.btnFermer{
+    display: flex;
+    justify-content: right;
+    
+}

@@ -47,6 +47,9 @@ input[type="button"] {
     margin: 5px 5px;
 
 }
+input[type="button"]:active {
+   background-color: chartreuse;
+}
 
 input[type="text"] {
     text-align: right;

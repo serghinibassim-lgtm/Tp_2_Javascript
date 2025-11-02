@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-content: space-around;
+
+}
+
+.div1 {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+}
+
+.div2 {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(6, 233, 36);
+}
+.div11{
+    background-color: chocolate;
+}

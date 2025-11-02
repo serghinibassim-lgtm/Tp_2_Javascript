@@ -1,0 +1,74 @@
+.container {
+    margin-top: 40px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.containerTodo {
+    background-color: #797272;
+    padding: 14px;
+max-width: 400px;
+    border-radius: 8px;
+}
+
+#divTache {
+    padding: 10px;
+    margin: 8px;
+    border-radius: 8px;
+
+    background-color: chartreuse;
+}
+
+.suprimButton {
+    background-color: rgba(227, 48, 12, 0.955);
+}
+
+.modifierButton {
+    background-color: rgb(225, 241, 12);
+}
+
+button {
+    padding: 4px;
+    margin: 4px;
+    width: 70px;
+    border-radius: 8px;
+    border: none;
+
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 6px rgba(13, 239, 193, 0.9);
+}
+
+#ListTach {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+input[type="text"] {
+    border-radius: 8px;
+    border: none;
+    height: 30px;
+    width: 250px;
+    padding: 10px 15px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+
+}
+
+input[type="text"]:focus {
+    border-color: #00b894;
+    box-shadow: 0 0 9px rgba(13, 239, 193, 0.9);
+
+
+}
+
+.task_text {
+    padding: 0;
+    margin: 0;
+    word-wrap: break-word;
+}

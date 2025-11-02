@@ -1,0 +1,16 @@
+.container{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+   
+  
+}
+.containerTimer{
+  width: 300px;
+    border-radius:6px;
+     background-color: antiquewhite;
+     padding: 20px;
+}
+#timer{
+    color: rgb(38, 0, 255);
+}

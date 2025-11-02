@@ -1,0 +1,37 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navBare {
+    height: 50px;
+    width: 100%;
+    padding: 15px;
+    background-color: bisque;
+}
+
+.contentMenu {
+    max-height: 0;
+    
+    overflow: hidden;
+    background-color: #c1cf05;
+    width: fit-content;
+    border-radius: 6px;
+    padding-right: 5px;
+    transition: max-height 0.4s ease;
+}
+.contentMenu.show{
+    max-height: 300px;
+    display: block;
+    visibility: visible;
+    opacity: 1;
+}
+#menuId:hover{
+    color: rgb(9, 36, 245);
+    cursor: pointer;
+    
+}
+#Titer{
+width: max-content;
+}
+
