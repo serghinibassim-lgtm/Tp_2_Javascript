@@ -1,0 +1,47 @@
+.container {
+    height: 50px;
+    width: 100%;
+    background-color: rgba(130, 177, 186, 0.453);
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    direction: rtl;
+}
+
+p {
+    margin: 10px;
+    font-style: italic;
+    font-weight: 600;
+
+}
+
+button {
+    border-radius: 12px;
+    border: 1px solid;
+    background-color: black;
+    color: aliceblue;
+}
+
+button:active {
+    transform: scale(1.1);
+}
+
+.somber_mod {
+    background-color: rgb(65, 60, 60);
+}
+
+.somber_mod h1 {
+    color: aqua;
+
+}
+
+.somber_mod .container {
+    background-color: rgb(66, 116, 117);
+
+}
+
+.somber_mod button {
+    border:none;
+    background-color: azure;
+    color: black;
+}
